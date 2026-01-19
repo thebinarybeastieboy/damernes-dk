@@ -1,0 +1,37 @@
+{
+    "id": "den-opmaerksomme",
+    "title": "Den Opmærksomme",
+    "poetic_entry": "Du mærker rummet, før du træder ind i det. Dine sanser fortæller dig historier, som andre overser.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du ved ofte, hvordan andre har det, før de selv ved det. Du opfanger stemninger, små ændringer i toneleje og uudtalte behov. Det føles ikke som en anstrengelse, men som en konstant strøm af information."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Når radaren aldrig slukkes, bliver systemet overbelastet. Du kan føle dig ansvarlig for stemningen i rummet. 'Hvis jeg kan mærke det, skal jeg nok også gøre noget ved det,' bliver en ubevidst regel, der dræner dig."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Evnen til dyb empati og forudseenhed. Når denne evne ikke bruges til at overvåge farer, men til at skabe dybde og nærvær, er det en gave. Det er kilden til intuition og menneskelig visdom."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Øv dig i at observere uden at intervenere. 'Jeg mærker, at stemningen er trykket. Det er en information, ikke en opgave.'"
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Søg sansemæssig ro. Naturen, stilhed eller vægtet dyne. Dit system har brug for pauser fra input for at kunne sortere i det, du mærker."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Opmærksomme er en arketype præget af høj sensorisk sensitivitet og empati. Lær at bruge din intuition uden at blive overbelastet.",
+        "keywords": [
+            "hypersensitiv",
+            "empati",
+            "intuition",
+            "overstimulering",
+            "højsensitiv"
+        ]
+    }
+}

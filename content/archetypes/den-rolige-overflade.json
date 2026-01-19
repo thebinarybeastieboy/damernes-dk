@@ -1,0 +1,37 @@
+{
+    "id": "den-rolige-overflade",
+    "title": "Den Rolige Overflade",
+    "poetic_entry": "Ingen ser stormen. De ser kun det stille vand, der reflekterer himlen.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du virker fattet, selv når verden brænder. Andre kommer til dig for at finde ro. Du holder dine egne følelser tæt ind til kroppen og viser sjældent sårbarhed. Det er vigtigt for dig ikke at være til besvær."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Du risikerer at blive usynlig, også for dig selv. Følelser, der ikke udtrykkes, sætter sig som spændinger i kroppen. Du kan føle dig ensom midt i mængden, fordi ingen kender din 'inderside'."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Stabilitet og evnen til at bevare hovedet koldt i kriser. Du er en klippe for andre. Din ro kan være smittende og healende."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Det er tilladt at krakelere. At vise følelser er ikke at miste kontrol, det er at skabe kontakt."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Udtryk dig kreativt eller fysisk, hvor ord ikke er nødvendige (dans, maling, sang). Find ét menneske eller et sted, hvor du kan 'lægge masken' og bare være uperfekt."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Rolige Overflade holder facaden, selv i stormvejr. Opdag styrken i sårbarhed og slip spændingerne.",
+        "keywords": [
+            "facade",
+            "kontrol",
+            "stabilitet",
+            "ensomhed",
+            "undertrykte følelser"
+        ]
+    }
+}

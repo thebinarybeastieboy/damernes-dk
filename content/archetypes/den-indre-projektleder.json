@@ -1,0 +1,39 @@
+{
+    "id": "den-indre-projektleder",
+    "title": "Den Indre Projektleder",
+    "poetic_entry": "Der er altid en liste. Og der er altid en bedre måde at gøre tingene på.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Din hjerne kører konstant scenarier. Optimering, planlægning, effektivisering. Du ser ikke bare tingene som de er, men som de *kunne* blive, hvis bare man lige fiksede det og det."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Det er svært at være til stede i nuet, fordi du altid er i gang med at forbedre fremtiden. Du kan være hård ved dig selv (og andre), når tingene ikke lever op til standarden. Det 'perfekte' bliver det godes fjende."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Visionær tænkning og evnen til at realisere drømme. Du ser potentiale overalt. Du sikrer fremdrift og kvalitet."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Accepter 'godt nok'. Tillad processer at være rodede. Nydelsen findes i nuet, ikke i det færdige resultat."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Selvhypnose og sansning. Kom ud af hovedet og ned i kroppen. Gør ting uden mål: tegn, gå en tur uden rute, lyt til musik uden at lave noget andet imens.\n\nPrøv HelloMind-appen, der tilbyder guidede selvhypnose-sessioner til at finde ro og slippe kontrollen. Download appen og start din rejse: https://hellomind.com/dk"
+        }
+    },
+    "seo": {
+        "excerpt": "Den Indre Projektleder optimerer og planlægger alt. Lær at slippe kontrollen og finde ro gennem selvhypnose og sansning.",
+        "keywords": [
+            "perfektionisme",
+            "planlægning",
+            "kontrol",
+            "struktur",
+            "optimering",
+            "selvhypnose",
+            "hellomind"
+        ]
+    }
+}

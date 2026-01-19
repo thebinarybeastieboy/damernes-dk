@@ -1,0 +1,37 @@
+{
+    "id": "den-tilpassede",
+    "title": "Den Tilpassede",
+    "poetic_entry": "Som vand tager du form efter beholderen. Det er din overlevelse, men også din ensomhed.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du er en kamæleon. Du kan tale med alle, og du får hurtigt folk til at føle sig godt tilpas. Du undgår instinktivt konflikter ved at glatte ud og justere dig selv ind, så du passer perfekt ind i situationen."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Du kan glemme, hvem du selv er, og hvad du selv vil. Når du hele tiden spejler andre, forsvinder din egen kontur. Frygten for afvisning styrer dine valg mere end dine egne ønsker."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Fleksibilitet og social smidighed. Evnen til at forstå mange forskellige perspektiver og bygge bro mellem mennesker. Du er diplomatisk og rummelig."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Mærk dine egne kanter igen. Det er sikkert at have en præference, selvom den er anderledes end gruppens."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Brug tid alene. Uden andre at spejle, falder systemet til ro i sin egen form. Øv dig i at sige små, ufarlige 'nej'er' eller udtrykke en simpel præference ('Jeg vil hellere have te end kaffe')."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Tilpassede er mester i social harmonisering, men kan miste sig selv. Lær at mærke dine egne grænser igen.",
+        "keywords": [
+            "pleaser",
+            "konfliktsky",
+            "tilpasning",
+            "diplomat",
+            "social intelligens"
+        ]
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "id": "den-ansvarsbaerende",
+    "title": "Den Ansvarsbærende",
+    "poetic_entry": "Nogen skal gøre det. Og den nogen bliver oftest dig, fordi du kan se, hvad der vil ske, hvis du lader være.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du er den, folk ringer til. Du er limen i familien, strategen på arbejdspladsen. Du har styr på detaljerne, og du slipper ikke bolden. Det føles trygt at have kontrol, fordi kaos føles farligt."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Tungt ansvar kan føre til bitterhed eller udmattelse. Følelsen af at være alene om at 'bære verden' kan skabe en indre hårdhed. Du mister letheden og legen, fordi alting bliver alvorligt og vigtigt."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "En enorm handlekraft og evne til at manifestere. Du skaber resultater og trygge rammer for andre. Din pålidelighed er en sjælden ressource."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Lær forskellen på *tildelt* ansvar og *taget* ansvar. Øv dig i at lade små ting falde, og opdag at verden stadig står."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Giv slip på kontrollen i små doser. Lad andre køre bilen, planlægge middagen eller bestemme ruten. Fysisk aktivitet, hvor du mærker din egen krop (f.eks. styrketræning), kan jorde ansvarsfølelsen."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Ansvarsbærende tager naturligt lederskab, men risikerer udbrændthed. Find balancen mellem kontrol og tillid.",
+        "keywords": [
+            "ansvar",
+            "kontrol",
+            "lederskab",
+            "udbrændthed",
+            "pålidelighed"
+        ]
+    }
+}

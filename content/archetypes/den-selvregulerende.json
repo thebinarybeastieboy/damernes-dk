@@ -1,0 +1,37 @@
+{
+    "id": "den-selvregulerende",
+    "title": "Den Selvregulerende",
+    "poetic_entry": "Du har lært at klare dig selv. Forventning er en dør, du for længst har lukket.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du beder sjældent om hjælp. Du foretrækker at løse dine egne problemer, for så ved du, at de bliver løst, og du skylder ikke nogen noget. Uafhængighed er din højeste værdi."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Hyper-uafhængighed er ofte et forsvar mod skuffelse. Det forhindrer dyb intimitet og gensidig afhængighed. Du kan ende med at føle dig isoleret og tro, at du *skal* klare alt selv."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Autonomi og ressourcestærke løsninger. Du står stærkt på egne ben og lader dig ikke kue. Du kender dine egne værdier og lever efter dem."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Sårbarhed er ikke svaghed. At lade nogen hjælpe dig er en gave til både dem og dig. Tillid kan opbygges langsomt."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Opsøg situationer, hvor samarbejde er nødvendigt og trygt. Øv dig i at modtage små tjenester. Sig 'tak' i stedet for 'jeg kan selv'."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Selvregulerende klarer alt selv. Lær at hyper-uafhængighed kan være et værn mod nærhed, og hvordan du åbner op.",
+        "keywords": [
+            "uafhængig",
+            "autonomi",
+            "tillid",
+            "hyper-uafhængighed",
+            "isolation"
+        ]
+    }
+}

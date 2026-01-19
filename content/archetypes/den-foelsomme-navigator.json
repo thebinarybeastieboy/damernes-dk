@@ -1,0 +1,37 @@
+{
+    "id": "den-foelsomme-navigator",
+    "title": "Den Følsomme Navigator",
+    "poetic_entry": "Dine følelser er ikke støj. De er et kompas, der peger mod sandheden.",
+    "sections": {
+        "mirror": {
+            "title": "Spejlet",
+            "content": "Du mærker verden intenst. Glæde, sorg, skønhed og smerte går lige ind. Du navigerer i livet via din intuition og mavefornemmelse, snarere end kold logik. Du er dybt forbundet til dine værdier."
+        },
+        "shadow": {
+            "title": "Skyggen",
+            "content": "Verden kan føles overvældende og barsk. Du kan have svært ved at sætte et skjold op. Andre kan misforstå din intensitet som 'hysteri' eller 'ustabilitet', hvilket kan få dig til at tvivle på dig selv."
+        },
+        "strength": {
+            "title": "Styrken",
+            "content": "Høj emotionel intelligens og autenticitet. Evnen til at mærke, hvad der er rigtigt og forkert på et dybt plan. Du bringer hjerte og mening ind i alt, hvad du gør."
+        },
+        "integration": {
+            "title": "Integration",
+            "content": "Dine følelser er data, ikke diktater. Lær at rumme intensiteten uden at drukne i den."
+        },
+        "regulation": {
+            "title": "Regulering",
+            "content": "Jordforbindelse er afgørende. Brug kroppen aktivt. Skab rammer og rutiner, der giver en tryg beholder for det følelsesmæssige indhold. Meditation med fokus på åndedrættet."
+        }
+    },
+    "seo": {
+        "excerpt": "Den Følsomme Navigator styrer efter hjertet. Lær at rumme emotionel intensitet og brug din intuition som styrke.",
+        "keywords": [
+            "følelser",
+            "intuition",
+            "autenticitet",
+            "intensitet",
+            "emotionel intelligens"
+        ]
+    }
+}
